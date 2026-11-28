@@ -317,4 +317,12 @@ main {
     margin-inline: auto;
 }
 
+#help_text {
+    font-size: var(--font-size-base);
+    min-width: 100vh;
+    width: 30%;
+    margin-inline: auto;
+    background-color: var(--green);
+}
+
 

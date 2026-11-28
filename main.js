@@ -223,12 +223,14 @@ zodiac_signs.forEach(zodiac => {
     p.id = zodiac.id;
     p.classList.add('zodiac_button');
 
+    const current_sound = new Audio(zodiac.sound);
+
     p.addEventListener('click', () => {
         show_result(zodiac);
 
         stop_sounds();
 
-        const current_sound = new Audio(zodiac.sound);
+
         current_sound.play();
 
         audio_files.push(current_sound);
@@ -237,16 +239,6 @@ zodiac_signs.forEach(zodiac => {
     text.appendChild(p);
 });
 
-//value
-//function render() {
-  //  if (date) {
-      //  const value = event.target.value;
-       // const result = document.querySelector('#result');
-       // const month = date_input.getMonth() +1;
-       // const day = date_input.getDate() +1;
-       // result.textContent = get_sign(month,day);
-   // }
-//};
 
 function show_result(sign) {
     result.textContent = sign.jelly;
@@ -310,7 +302,7 @@ if (button) {
 
 
 
-//check for changes
+
 if (button) {
 button.addEventListener('click', () => {
     console.log('submit clicked');
@@ -323,13 +315,24 @@ if (date) {
     })
 };
 
+const help_button = document.querySelector("#help");
+const help_text = document.querySelector("#help_text");
+help_button.addEventListener("click", () => {
+    if (help_button.textContent == "Help"){
+        help_button.textContent = "Hide text";
+        help_text.style.visibility ="visible";
+        help_text.textContent = "This website tells you what Jellycat you are based off of your zodiac sign. Select a sign or enter your birthday to find out what Jellycat you are! "
+    }
+
+    else {
+        help_button.textContent = "Help";
+        help_text.style.visibility = "hidden";
+        help_text.textContent = ""
+    }
+
+    
+});
 
 
 
 
-
-
-//console.log(get_sign(5,1));
-//console.log(get_sign(1,27));
-//console.log(get_sign(12,28));
-//console.log(get_sign(1,2));
