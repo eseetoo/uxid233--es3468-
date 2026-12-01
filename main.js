@@ -8,7 +8,6 @@ const zodiac_signs =
     start_day: 22,
     end_month: 1,
     end_day: 19,
-    sound: "audio/cap.mp3",
     image_id: "jellies/pinecone.png",
     image_alt: "smiling pinecone tree stuffed animal",
     description: "ambitious, disciplined, reserved",
@@ -22,12 +21,11 @@ const zodiac_signs =
     start_day: 20,
     end_month: 2,
     end_day: 18,
-    sound: "audio/aqua.mp3",
     image_id: "jellies/acorns.png",
     image_alt: "2 smiling acorn stuffed animals",
     description: "unconventional, intellectual, independent",
     sound: "audio/sound2.mp3",
-    title: "Capricorn Audio"},
+    title: "Aquarius Audio"},
 
     {sign: "Pisces",
     id: "pisces",
@@ -36,12 +34,11 @@ const zodiac_signs =
     start_day: 19,
     end_month: 3,
     end_day: 20,
-    sound: "audio/pisc.mp3",
     image_id: "jellies/coral.png",
     image_alt: "pink smiling coral stuffed animal",
     description: "empathetic, imaginative, dreamy",
     sound: "audio/sound3.mp3",
-    title: "Capricorn Audio"},
+    title: "Pisces Audio"},
 
     {sign: "Aries",
     id: "aries",
@@ -50,12 +47,11 @@ const zodiac_signs =
     start_day: 21,
     end_month: 4,
     end_day: 19,
-    sound: "audio/aries.mp3",
     image_id: "jellies/egg.png",
     image_alt: "smiling boiled egg with glasses stuffed animal",
     description: "bold, impulsive, passionate",
     sound: "audio/sound4.mp3",
-    title: "Capricorn Audio"},
+    title: "Aries Audio"},
 
     {sign: "Taurus",
     id: "taurus",
@@ -64,12 +60,11 @@ const zodiac_signs =
     start_day: 20,
     end_month: 5,
     end_day: 20,
-    sound: "audio/taur.mp3",
     image_id: "jellies/soyella.png",
     image_alt: "smiling edamame bean stuffed animal",
     description: "loyal, grounded, stubborn",
     sound: "audio/sound5.mp3",
-    title: "Capricorn Audio"},
+    title: "Taurus Audio"},
 
     {sign: "Gemini",
     id: "gemini",
@@ -78,12 +73,11 @@ const zodiac_signs =
     start_day: 21,
     end_month: 6,
     end_day: 20,
-    sound: "audio/gem.mp3",
     image_id: "jellies/pebble.png",
     image_alt: "smiling pebble stuffed animal",
     description: "witty, curious, adaptable",
     sound: "audio/sound6.mp3",
-    title: "Capricorn Audio"},
+    title: "Gemini Audio"},
 
     {sign: "Cancer",
     id: "cancer",
@@ -92,12 +86,11 @@ const zodiac_signs =
     start_day: 21,
     end_month: 7,
     end_day: 22,
-    sound: "audio/canc.mp3",
     image_id: "jellies/kettleboard.png",
     image_alt: "smiling kettlebell stuffed animal",
     description: "nurturing, intuitive, sentimental",
     sound: "audio/sound7.mp3",
-    title: "Capricorn Audio"},
+    title: "Cancer Audio"},
 
     {sign: "Leo",
     id: "leo",
@@ -106,12 +99,11 @@ const zodiac_signs =
     start_day: 23,
     end_month: 8,
     end_day: 22,
-    sound: "audio/leo.mp3",
     image_id: "jellies/eggToast.png",
     image_alt: "smiling egg on toast stuffed animal",
     description: "charismatic, confident, dramatic",
     sound: "audio/sound8.mp3",
-    title: "Capricorn Audio"},
+    title: "Leo Audio"},
 
     {sign: "Virgo",
     id: "virgo",
@@ -120,12 +112,11 @@ const zodiac_signs =
     start_day: 23,
     end_month: 9,
     end_day: 22,
-    sound: "audio/virg.mp3",
     image_id: "jellies/bagel.png",
     image_alt: "smiling bagel stuffed animal",
     description: "analytical, meticulous, practical",
     sound: "audio/sound9.mp3",
-    title: "Capricorn Audio"},
+    title: "Virgo Audio"},
 
     {sign: "Libra",
     id: "libra",
@@ -134,12 +125,11 @@ const zodiac_signs =
     start_day: 23,
     end_month: 10,
     end_day: 22,
-    sound: "audio/lib.mp3",
     image_id: "jellies/raindrop.png",
     image_alt: "smiling blue raindrop stuffed animal",
     description: "charming, diplomatic, indecisive",
     sound: "audio/sound10.mp3",
-    title: "Capricorn Audio"},
+    title: "Libra Audio"},
 
     {sign: "Scorpio",
     id: "scorpio",
@@ -148,12 +138,11 @@ const zodiac_signs =
     start_day: 23,
     end_month: 11,
     end_day: 21,
-    sound: "audio/scorp.mp3",
     image_id: "jellies/comet.png",
     image_alt: "smiling orange space comet stuffed animal",
     description: "intense, mysterious, magnetic",
     sound: "audio/sound11.mp3",
-    title: "Capricorn Audio"},
+    title: "Scorpio Audio"},
 
     {sign: "Sagittarius",
     id: "sagittarius",
@@ -162,12 +151,11 @@ const zodiac_signs =
     start_day: 22,
     end_month: 12,
     end_day: 21,
-    sound: "audio/sag.mp3",
     image_id: "jellies/eggetha.png",
     image_alt: "smiling egg and egg holder stuffed animal",
     description: "adventurous, optimistic, restless",
     sound: "audio/sound12.mp3",
-    title: "Capricorn Audio"}];
+    title: "Sagittarius Audio"}];
 
     console.log(zodiac_signs)
 
@@ -261,7 +249,7 @@ stop_button.addEventListener('click', () => {
     stop_sounds();
 });
 
-audio_button.appendChild(stop_button);
+audio_player.appendChild(stop_button);
 
 
 const audio_files = [];
