@@ -159,23 +159,6 @@ const zodiac_signs =
 
     console.log(zodiac_signs)
 
-    function welcome() {
-        console.log("Welcome, enter your birthday.");
-    }
-    function play_sign_sound() {
-        console.log("play_sign_sound: plays selected sign's audio clip");
-    }
-  
-    function open_help() {
-        console.log("open_help: opens help page")
-    }
-    
-    function save_last_sign() {
-        console.log("save_last_sign: saves last sign")
-    }
-
-
-
 
 const number_of_zodiac = zodiac_signs.length
 
