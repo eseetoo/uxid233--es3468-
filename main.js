@@ -160,6 +160,10 @@ const zodiac_signs =
     console.log(zodiac_signs)
 
 
+
+
+
+
 const number_of_zodiac = zodiac_signs.length
 
 for (let i=0; i < number_of_zodiac; i++) {
